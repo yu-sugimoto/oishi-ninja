@@ -27,7 +27,7 @@ import NavBar from "../components/NavBar.vue";
 .router-link-wrapper {
 	display: flex;
 	justify-content: center;
-	margin-top: 20px;
+	margin-top: 8px;
 }
 .go-to-ranking-link {
 	width: 178px;
