@@ -5,7 +5,7 @@ import NavBar from "../components/NavBar.vue";
 </script>
 <template>
 	<NavBar/>
-	<main>
+	<main class="home-main">
 		<h1 class="title">
 			あなたの好きな<br/>
 			日本食が見つかる
@@ -18,6 +18,12 @@ import NavBar from "../components/NavBar.vue";
 </template>
 
 <style lang="css" scoped>
+.home-main {
+	max-width: 560px;
+	margin: 0 auto;
+	padding: 0 16px;
+	position: relative;
+}
 .title {
 	font-size: 32px;
 	font-weight: bold;
